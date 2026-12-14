@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F8F6FF"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <!-- App heading -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✦ FAMILY FUNCTION REMINDER"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#8872C5"
+            android:letterSpacing="1.1"/>
+
+        <!-- Welcome message -->
+        <TextView
+            android:id="@+id/textview_first"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome to your Family Space!"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#30264A"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Never miss a beautiful family moment."
+            android:textColor="#777184"
+            android:textSize="15sp"
+            android:layout_marginTop="9dp"/>
+
+        <!-- Family moments card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#E9E1FF"
+            android:padding="22dp"
+            android:layout_marginTop="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="♡ Family Moments"
+                android:textColor="#49376D"
+                android:textStyle="bold"
+                android:textSize="20sp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Birthdays, weddings, anniversaries and every special occasion deserve to be remembered."
+                android:textColor="#66577E"
+                android:textSize="15sp"
+                android:layout_marginTop="10dp"/>
+
+        </LinearLayout>
+
+        <!-- Add event button -->
+        <Button
+            android:id="@+id/button_first"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="24dp"
+            android:text="+ Add New Event"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#8B79C6"/>
+
+        <!-- Upcoming events -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upcoming Events ✨"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor="#30264A"
+            android:layout_marginTop="32dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="All your upcoming family occasions."
+            android:textSize="14sp"
+            android:textColor="#777184"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Saved events appear here -->
+        <LinearLayout
+            android:id="@+id/savedEvents"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="18dp"/>
+
+        <!-- Footer -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Made with love for your family ♥"
+            android:textSize="13sp"
+            android:textColor="#8B79C6"
+            android:gravity="center"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

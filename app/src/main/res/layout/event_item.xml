@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="22dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✦ FAMILY OCCASION"
+            android:textColor="#927DC9"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:letterSpacing="1.2"/>
+
+        <TextView
+            android:id="@+id/cardEventName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Event Name"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor="#30264A"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:id="@+id/cardEventDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Date"
+            android:textSize="16sp"
+            android:textColor="#66577E"/>
+
+        <TextView
+            android:id="@+id/cardEventVenue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="9dp"
+            android:text="Venue"
+            android:textSize="15sp"
+            android:textColor="#777184"/>
+
+        <TextView
+            android:id="@+id/cardEventDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="9dp"
+            android:text="Description"
+            android:textSize="14sp"
+            android:textColor="#777184"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#EEE9F8"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/editEventButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="4dp"
+            android:text="✎  Edit Event"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:backgroundTint="#8B79C6"/>
+
+        <Button
+            android:id="@+id/deleteEventButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="8dp"
+            android:text="Delete Event"
+            android:textColor="#66517F"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:backgroundTint="#F0EBFA"/>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

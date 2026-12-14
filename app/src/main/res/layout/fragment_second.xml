@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F8F6FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create a Family Moment"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#30264A"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Keep every special occasion remembered."
+            android:textSize="15sp"
+            android:textColor="#777184"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"/>
+
+        <EditText
+            android:id="@+id/eventName"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Event Name"
+            android:inputType="textCapSentences"
+            android:textColor="#222222"
+            android:textColorHint="#666666"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/eventDate"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Select Event Date"
+            android:focusable="false"
+            android:clickable="true"
+            android:inputType="none"
+            android:textColor="#222222"
+            android:textColorHint="#666666"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/eventTime"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Select Event Time"
+            android:focusable="false"
+            android:clickable="true"
+            android:inputType="none"
+            android:textColor="#222222"
+            android:textColorHint="#666666"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/eventVenue"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Event Venue"
+            android:inputType="textCapSentences"
+            android:textColor="#222222"
+            android:textColorHint="#666666"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/eventDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Event Description"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:gravity="top"
+            android:textColor="#222222"
+            android:textColorHint="#666666"
+            android:padding="12dp"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/saveEventButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Save Event"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#8B79C6"/>
+
+    </LinearLayout>
+
+</ScrollView>
